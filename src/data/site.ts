@@ -9,8 +9,8 @@ export const site = {
  phone: '11947704632',
  phoneLabel: '(11) 94770-4632',
  // Canal comercial de pedidos de orçamento: atendimento Edna.
- whatsappNumber: '11997531839',
- whatsappLabel: '(11) 99753-1839',
+ whatsappNumber: '11947704632',
+ whatsappLabel: '(11) 947704632',
  landline: '(11) 4357-3447',
  landlineHref: '+551143573447',
  email: 'alfacorrimao@hotmail.com',
