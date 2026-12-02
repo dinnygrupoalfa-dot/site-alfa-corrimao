@@ -24,7 +24,7 @@ for(const file of htmlFiles){
  for(const match of html.matchAll(/<img\b[^>]*>/g))assert.match(match[0],/alt="[^"]+"/);
 }
 // A página de vendas é exclusiva de Ernani; demais páginas preservam o atendimento da Edna.
-const commercialNumber='5511997531839';
+const commercialNumber='';
 const campaignNumber='5511947704632';
 const contactHtml=await readFile(join(root,'contato','index.html'),'utf8');
 const landingHtml=await readFile(join(root,'corrimaos-para-predios','index.html'),'utf8');
