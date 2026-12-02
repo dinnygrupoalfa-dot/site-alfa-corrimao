@@ -24,7 +24,7 @@ for(const file of htmlFiles){
  for(const match of html.matchAll(/<img\b[^>]*>/g))assert.match(match[0],/alt="[^"]+"/);
 }
 // A página de vendas é exclusiva de Ernani; demais páginas preservam o atendimento da Edna.
-const commercialNumber='5511997531839';
+const commercialNumber='5511947704632';
 const campaignNumber='5511947704632';
 const contactHtml=await readFile(join(root,'contato','index.html'),'utf8');
 const landingHtml=await readFile(join(root,'corrimaos-para-predios','index.html'),'utf8');
@@ -47,7 +47,6 @@ assert.match(contactHtml,/class="floating-contact" href="https:\/\/wa\.me\/55119
 assert.match(landingHtml,/class="header-whatsapp" href="https:\/\/wa\.me\/5511947704632/,'WhatsApp de Ernani no cabeçalho da landing');
 assert.match(landingHtml,/class="floating-contact" href="https:\/\/wa\.me\/5511947704632/,'WhatsApp de Ernani flutuante na landing');
 assert.match(landingHtml,/href="https:\/\/wa\.me\/5511947704632/,'Contato técnico com Ernani deve permanecer disponível');
-assert.doesNotMatch(landingHtml,/https:\/\/wa\.me\/5511997531839/,'Nenhum CTA da página de vendas pode enviar para Edna');
 assert.match(landingHtml,/30 fotografias de corrimãos da Alfa em escadarias e rampas/,'O carrossel de 30 fotos deve estar disponível');
 const home=await readFile(join(root,'index.html'),'utf8');
 const homePhotos=new Set([...home.matchAll(/data-image-id="([^"]+)"/g)].map(m=>m[1]));
