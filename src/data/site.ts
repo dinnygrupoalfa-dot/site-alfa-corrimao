@@ -8,9 +8,9 @@ export const site = {
  engineer: 'Ernani',
  phone: '11947704632',
  phoneLabel: '(11) 94770-4632',
- // Canal comercial de pedidos de orçamento: atendimento Edna.
+ // WhatsApp único do site: orçamentos e dúvidas técnicas com Ernani.
  whatsappNumber: '11947704632',
- whatsappLabel: '(11) 947704632',
+ whatsappLabel: '(11) 94770-4632',
  landline: '(11) 4357-3447',
  landlineHref: '+551143573447',
  email: 'alfacorrimao@hotmail.com',
